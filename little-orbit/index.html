@@ -1,0 +1,49 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Little Orbit</title><meta name="description" content="A little world of pixel symbols."><style>
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(assets/font-0.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(assets/font-1.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/font-2.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(assets/font-3.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(assets/font-4.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(assets/font-5.ttf) format('truetype');
+}
+
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden}body{background:#fdfdfb;color:#161913;font-family:'DM Sans',Arial,sans-serif}button,a{-webkit-tap-highlight-color:transparent;color:inherit}button{font:inherit;cursor:pointer}header{height:76px;position:absolute;z-index:10;top:0;left:0;width:100%;padding:0 3.5%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #20271914;background:#fdfdfb85;backdrop-filter:blur(8px)}.brand{font-size:18px;letter-spacing:-1px;font-weight:700;display:flex;align-items:center;gap:9px;text-decoration:none}.brand-mark{width:22px;height:22px;background:#191e15;border-radius:50%;position:relative}.brand-mark:before{content:'';position:absolute;border:1px solid #e5efbd;width:29px;height:8px;border-radius:50%;left:-4px;top:6px;transform:rotate(-35deg)}nav{display:flex;gap:35px}nav button,.reset{border:0;background:none;font-size:11px;padding:10px 0}.reset{display:flex;align-items:center;gap:8px}.reset i{width:6px;height:6px;border-radius:50%;background:#99ac77}main{position:relative;isolation:isolate;width:100%;height:100svh;min-height:460px;overflow:hidden}.objects{position:absolute;inset:0;pointer-events:none;z-index:2}.object{position:absolute;left:0;top:0;line-height:1;user-select:none;display:flex;align-items:center;justify-content:center;filter:drop-shadow(0 4px 3px #343d2213)}.emoji{font-family:'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif}.chrome{width:1em;height:1em;border-radius:50%;background:radial-gradient(ellipse at 30% 22%,#fff 0%,#e8eae7 13%,#777e7a 23%,#fafff9 32%,#b0b5b1 42%,#4c534e 48%,#f3f5ef 57%,#939b93 71%,#c3c7be 85%,#4f554c 100%);box-shadow:inset -3px -3px 6px #1c27154a,inset 1px 1px 3px #fff;position:relative}.chrome:after{content:'';position:absolute;inset:4% 38%;border-left:1px solid #fff9;border-right:2px solid #48534580;border-radius:50%;transform:rotate(-20deg)}.intro{position:absolute;z-index:3;left:50%;top:40%;transform:translate(-50%,-50%);width:94%;text-align:center;pointer-events:none}.eyebrow{font-size:10px;letter-spacing:2px;text-transform:uppercase;margin-bottom:18px}.intro h1{font-family:'Barlow Condensed','Impact','Arial Narrow',sans-serif;font-size:clamp(60px,10.9vw,175px);line-height:.88;letter-spacing:-.025em;margin:0;font-weight:800}.intro p{font-size:13px;color:#6f746a;margin:24px 0 0;letter-spacing:-.1px}.magnet-anchor{position:absolute;z-index:5;top:65%;left:50%;transform:translate(-50%,-50%)}.magnet{border:1px solid #202719;background:#fdfdfb;border-radius:50px;min-width:174px;height:54px;padding:0 24px;font-size:13px;display:flex;align-items:center;justify-content:center;gap:20px;touch-action:manipulation}.magnet .arrow{font-size:19px}.hint{position:absolute;top:calc(65% + 48px);left:50%;transform:translateX(-50%);font-size:9px;color:#868b7f;z-index:4;text-align:center;white-space:nowrap;letter-spacing:.7px}.hint:before{content:'';display:inline-block;width:4px;height:4px;border-radius:50%;background:#9ba98b;margin-right:7px;vertical-align:middle}.footer{position:absolute;z-index:7;bottom:25px;left:3.5%;right:3.5%;display:flex;justify-content:space-between;align-items:end;font-size:9px;line-height:1.6;letter-spacing:.25px;pointer-events:none}.footer span:nth-child(2){text-align:center;color:#83897b}.footer span:last-child{text-align:right}.footer b{font-weight:500}.orbit-label{position:absolute;top:92px;left:3.5%;font-size:9px;color:#858b7d;z-index:4;letter-spacing:.6px}dialog{border:1px solid #ccd1c5;border-radius:20px;max-width:430px;width:85%;padding:35px;background:#fdfdfb;color:#161913}dialog::backdrop{background:#26321d22;backdrop-filter:blur(9px)}dialog h2{font-family:'Barlow Condensed',sans-serif;font-size:44px;line-height:1;margin:35px 0 20px}dialog p{font-size:13px;line-height:1.8;color:#69725d}dialog button{float:right;border:0;background:#edf0e7;border-radius:30px;padding:8px 14px;font-size:11px}:focus-visible{outline:2px solid #889d68;outline-offset:5px}@media(max-width:700px){header{height:62px;padding:0 6%}.brand{font-size:16px}nav{gap:18px}nav button,.reset{font-size:9px}.reset .desktop{display:none}.intro{top:39%}.intro h1{font-size:12vw;line-height:.96}.intro p{font-size:11px;margin-top:18px}.eyebrow{font-size:8px;letter-spacing:1.6px}.magnet-anchor{top:62%}.hint{top:calc(62% + 43px);font-size:8px}.magnet{height:48px;min-width:160px;font-size:12px}.footer{left:6%;right:6%;bottom:20px;font-size:8px}.footer span:nth-child(2){display:none}.orbit-label{top:78px;left:6%;font-size:8px}}@media(prefers-reduced-motion:reduce){*{}}
+.object{filter:none}.object svg{width:100%;height:100%;display:block;overflow:visible;shape-rendering:crispEdges}.reset i{background:#143dff}.hint:before{background:#143dff}.intro{transition:opacity 220ms ease,filter 220ms ease}
+.is-gathering .intro{opacity:.24;filter:blur(2px)}
+.magnet-anchor{padding:16px}
+</style></head><body><header><a class="brand" href="./" aria-label="Little Orbit home"><span class="brand-mark"></span>little orbit®</a><nav aria-label="Main navigation"><button id="about">Our little world</button><button id="play">Playground ↗</button></nav><button class="reset" id="reset" aria-label="Scatter objects and reset the field"><i></i><span class="desktop">RESET THE FIELD</span><span>↻</span></button></header><main id="hero"><div class="orbit-label">INDEPENDENT SPIRITS. SHARED GRAVITY.</div><div class="objects" id="objects" aria-hidden="true"></div><div class="intro"><div class="eyebrow">A playground for the pleasantly unexpected</div><h1>GOOD THINGS<br>COME TOGETHER.</h1><p>A few little things. One irresistible pull.</p></div><div class="magnet-anchor" id="anchor"><button class="magnet" id="magnet" aria-pressed="false"><span id="button-text">Try the pull</span><span class="arrow">↗</span></button></div><div class="hint" id="hint" aria-live="polite">A LITTLE WORLD OF SYMBOLS.</div><div class="footer"><span>LITTLE ORBIT / 2026<br><b>A SMALL EXPERIMENT IN ATTRACTION.</b></span><span>SYMBOLS, PIXELS & HAPPY ACCIDENTS.<br>ALL FLOATING IN THE SAME LITTLE WORLD.</span><span>LITTLE ORBIT<br>01 — SYMBOLS</span></div></main><dialog id="about-dialog"><button id="close">Close ×</button><h2>A LITTLE WORLD.<br>A LOT OF ATTRACTION.</h2><p>Little Orbit is an imaginary creative playground. Blue pixel symbols float in their own orbits — a little curiosity pulls them closer, without taking them away from home.</p><p>꽃 대신 기호, 조각 대신 픽셀. 작은 것들이 함께 만드는 하나의 세계.</p></dialog><script src="app.js"></script></body></html>
